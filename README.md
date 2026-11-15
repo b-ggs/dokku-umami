@@ -16,12 +16,6 @@ On your Dokku host, create an app for Umami
 dokku apps:create umami
 ```
 
-Make `main` the deploy branch
-
-```bash
-dokku git:set umami deploy-branch main
-```
-
 ### Set up Postgres
 
 Ensure that the Postgres plugin is installed
